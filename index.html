@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE LAST VOYAGE</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2308141c'/%3E%3Cpath d='M6 21h20l-3 5H9zM15 5h2v15h-2zM17 7l8 8h-8zM15 9l-6 6h6z' fill='%23d8a657'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="viewport-frame">
+        <canvas id="scene-canvas"></canvas>
+
+        <!-- Hairline 2px bottom progress whisper -->
+        <div id="mini-progress-track">
+          <div id="mini-progress-fill"></div>
+        </div>
+
+        <!-- WebGL Context Lost Banner -->
+        <div id="webgl-lost-banner" class="hidden">
+          <p>WebGL context lost. Attempting to restore…</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

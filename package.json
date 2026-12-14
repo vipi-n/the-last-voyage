@@ -1,0 +1,23 @@
+{
+  "name": "the-last-voyage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Last Voyage — Procedural 45-second 17th-century three-masted galleon sunset cinematic built with Three.js, TypeScript, GLSL, GSAP, and Web Audio API",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174",
+    "qa": "node scripts/capture_qa.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.174.0",
+    "playwright-core": "^1.51.1",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2"
+  }
+}
